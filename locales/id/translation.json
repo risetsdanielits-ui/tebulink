@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Tebulink - Deteksi Penyakit Tebu dengan Kecerdasan Buatan",
+    "description": "Deteksi penyakit tanaman tebu dengan AI. Tebulink membantu petani mengidentifikasi dan mengelola penyakit tanaman tebu dengan cepat dan akurat."
+  },
+  "nav": {
+    "features": "Fitur",
+    "howItWorks": "Cara Kerja",
+    "testimonials": "Testimoni",
+    "contact": "Kontak",
+    "getStarted": "Mulai Sekarang"
+  },
+  "hero": {
+    "title": "Revolusi Pertanian Tebu dengan <span class=\"text-primary\">Teknologi AI</span>",
+    "subtitle": "Deteksi dan kelola penyakit tanaman tebu dalam hitungan detik dengan solusi berbasis AI kami. Tingkatkan hasil panen dan kurangi kerugian dengan deteksi penyakit yang akurat dan instan.",
+    "ctaPrimary": "Coba Tebulink Gratis",
+    "ctaSecondary": "Pelajari Lebih Lanjut"
+  },
+  "features": {
+    "title": "Fitur Unggulan untuk Pertanian Lebih Baik",
+    "subtitle": "Tebulink menggabungkan teknologi AI mutakhir dengan desain yang sederhana dan intuitif untuk membantu melindungi tanaman tebu Anda.",
+    "feature1": {
+      "title": "Deteksi Penyakit Instan",
+      "description": "Unggah foto tanaman tebu Anda dan dapatkan identifikasi penyakit yang akurat dengan teknologi AI canggih kami."
+    },
+    "feature2": {
+      "title": "Analisis Real-time",
+      "description": "Pantau kesehatan kebun Anda dengan analisis komprehensif dan wawasan yang dapat ditindaklanjuti untuk mencegah wabah penyakit."
+    },
+    "feature3": {
+      "title": "Aman & Privasi Terjaga",
+      "description": "Data Anda dienkripsi dan aman. Kami memprioritaskan privasi dan keamanan informasi kebun Anda."
+    }
+  },
+  "howItWorks": {
+    "title": "Cara Kerja Tebulink",
+    "subtitle": "Mulailah dengan tiga langkah sederhana untuk melindungi tanaman tebu Anda.",
+    "step1": "Unggah Foto",
+    "step1Desc": "Ambil foto tanaman tebu Anda atau unggah foto yang sudah ada dari perangkat Anda.",
+    "step2": "Analisis AI",
+    "step2Desc": "AI canggih kami menganalisis gambar untuk mendeteksi tanda-tanda penyakit atau hama.",
+    "step3": "Dapatkan Hasil",
+    "step3Desc": "Dapatkan hasil instan dengan informasi terperinci dan rekomendasi penanganan masalah."
+  },
+  "testimonials": {
+    "title": "Apa Kata Petani",
+    "subtitle": "Bergabunglah dengan ribuan petani yang mempercayai Tebulink untuk kebutuhan pertanian tebu mereka.",
+    "testimonial1": "\"Tebulink telah mengubah cara kami mengelola kebun tebu. Deteksi AI-nya sangat akurat dan membantu kami mendeteksi penyakit lebih dini.\"",
+    "testimonial2": "\"Analisis real-time telah menjadi pembeda untuk perkebunan kami. Kami berhasil mengurangi kerugian panen hingga 30% sejak menggunakan Tebulink.\"",
+    "testimonial3": "\"Sebagai petani kecil, saya sangat menghargai kemudahan penggunaan Tebulink. Deteksi penyakitnya cepat dan rekomendasinya praktis.\""
+  },
+  "cta": {
+    "title": "Siap Melindungi Tanaman Tebu Anda?",
+    "subtitle": "Bergabunglah dengan ribuan petani yang mempercayai deteksi penyakit berbasis AI dari Tebulink.",
+    "primary": "Mulai Uji Coba Gratis",
+    "secondary": "Hubungi Penjualan"
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "subtitle": "Punya pertanyaan tentang Tebulink? Tim kami siap membantu Anda memaksimalkan penggunaan platform kami.",
+    "email": "Email",
+    "phone": "Telepon",
+    "address": "Alamat",
+    "form": {
+      "name": "Nama Lengkap",
+      "email": "Email",
+      "subject": "Subjek",
+      "message": "Pesan",
+      "submit": "Kirim Pesan"
+    }
+  },
+  "footer": {
+    "description": "Memberdayakan petani tebu dengan solusi deteksi penyakit dan manajemen tanaman berbasis AI.",
+    "company": "Perusahaan",
+    "legal": "Legal",
+    "rights": "© 2025 Tebulink. Seluruh hak cipta dilindungi."
+  }
+}

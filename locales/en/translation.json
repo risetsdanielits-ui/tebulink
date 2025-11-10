@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Tebulink - AI-Powered Sugarcane Disease Detection",
+    "description": "Detect sugarcane diseases with AI. Tebulink helps farmers identify and manage sugarcane plant diseases quickly and accurately."
+  },
+  "nav": {
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "title": "Revolutionizing Sugarcane Farming with <span class=\"text-primary\">AI Technology</span>",
+    "subtitle": "Detect and manage sugarcane diseases in seconds with our advanced AI-powered solution. Increase your yield and reduce losses with accurate, instant disease detection.",
+    "ctaPrimary": "Try Tebulink Free",
+    "ctaSecondary": "Learn More"
+  },
+  "features": {
+    "title": "Powerful Features for Better Farming",
+    "subtitle": "Tebulink combines cutting-edge AI technology with simple, intuitive design to help you protect your sugarcane crops.",
+    "feature1": {
+      "title": "Instant Disease Detection",
+      "description": "Upload a photo of your sugarcane plant and get instant, accurate disease identification with our advanced AI technology."
+    },
+    "feature2": {
+      "title": "Real-time Analytics",
+      "description": "Monitor your farm's health with comprehensive analytics and actionable insights to prevent disease outbreaks."
+    },
+    "feature3": {
+      "title": "Secure & Private",
+      "description": "Your data is encrypted and secure. We prioritize your privacy and the security of your farm's information."
+    }
+  },
+  "howItWorks": {
+    "title": "How Tebulink Works",
+    "subtitle": "Get started with our simple three-step process to protect your sugarcane crops.",
+    "step1": "Upload Photo",
+    "step1Desc": "Take a clear photo of your sugarcane plant or upload an existing one from your device.",
+    "step2": "AI Analysis",
+    "step2Desc": "Our advanced AI analyzes the image to detect any signs of disease or pest infestation.",
+    "step3": "Get Results",
+    "step3Desc": "Receive instant results with detailed information and recommended actions to treat the issue."
+  },
+  "testimonials": {
+    "title": "What Farmers Are Saying",
+    "subtitle": "Join thousands of farmers who trust Tebulink for their sugarcane farming needs.",
+    "testimonial1": "\"Tebulink has transformed how we manage our sugarcane farm. The AI detection is incredibly accurate and has helped us catch diseases early.\"",
+    "testimonial2": "\"The real-time analytics have been a game-changer for our plantation. We've reduced crop losses by 30% since we started using Tebulink.\"",
+    "testimonial3": "\"As a small-scale farmer, I appreciate how easy Tebulink is to use. The disease detection is fast and the recommendations are practical.\""
+  },
+  "cta": {
+    "title": "Ready to Protect Your Sugarcane Crops?",
+    "subtitle": "Join thousands of farmers who trust Tebulink for accurate, AI-powered disease detection.",
+    "primary": "Start Free Trial",
+    "secondary": "Contact Sales"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions about Tebulink? Our team is here to help you get the most out of our platform.",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message"
+    }
+  },
+  "footer": {
+    "description": "Empowering sugarcane farmers with AI-powered disease detection and crop management solutions.",
+    "company": "Company",
+    "legal": "Legal",
+    "rights": "© 2025 Tebulink. All rights reserved."
+  }
+}

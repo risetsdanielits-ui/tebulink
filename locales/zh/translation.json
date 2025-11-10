@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Tebulink - 人工智能甘蔗病害检测",
+    "description": "使用AI检测甘蔗病害。Tebulink帮助农民快速准确地识别和管理甘蔗植物病害。"
+  },
+  "nav": {
+    "features": "功能特点",
+    "howItWorks": "工作原理",
+    "testimonials": "用户评价",
+    "contact": "联系我们",
+    "getStarted": "立即开始"
+  },
+  "hero": {
+    "title": "用<span class=\"text-primary\">AI技术</span>革新甘蔗种植",
+    "subtitle": "使用我们先进的AI解决方案，几秒钟内检测和管理甘蔗病害。通过准确、即时的病害检测提高产量并减少损失。",
+    "ctaPrimary": "免费试用Tebulink",
+    "ctaSecondary": "了解更多"
+  },
+  "features": {
+    "title": "强大功能，助力农业",
+    "subtitle": "Tebulink将尖端AI技术与简单直观的设计相结合，帮助您保护甘蔗作物。",
+    "feature1": {
+      "title": "即时病害检测",
+      "description": "上传甘蔗植物的照片，通过我们先进的AI技术获得即时、准确的病害识别。"
+    },
+    "feature2": {
+      "title": "实时分析",
+      "description": "通过全面的分析和可行的见解监控农田健康状况，预防病害爆发。"
+    },
+    "feature3": {
+      "title": "安全与隐私",
+      "description": "您的数据经过加密，安全可靠。我们优先考虑您的隐私和农场信息的安全。"
+    }
+  },
+  "howItWorks": {
+    "title": "Tebulink如何工作",
+    "subtitle": "通过简单的三个步骤开始保护您的甘蔗作物。",
+    "step1": "上传照片",
+    "step1Desc": "拍摄甘蔗植物的清晰照片或从设备上传现有照片。",
+    "step2": "AI分析",
+    "step2Desc": "我们先进的AI分析图像，检测任何病害或虫害迹象。",
+    "step3": "获取结果",
+    "step3Desc": "即时获取结果，包含详细信息和推荐的处理措施。"
+  },
+  "testimonials": {
+    "title": "农民的评价",
+    "subtitle": "加入数千名信任Tebulink进行甘蔗种植的农民。",
+    "testimonial1": "\"Tebulink彻底改变了我们管理甘蔗田的方式。AI检测非常准确，帮助我们及早发现病害。\"",
+    "testimonial2": "\"实时分析功能改变了我们的种植园。自使用Tebulink以来，我们成功将作物损失减少了30%。\"",
+    "testimonial3": "\"作为小规模农民，我非常欣赏Tebulink的易用性。病害检测速度快，建议实用。\""
+  },
+  "cta": {
+    "title": "准备好保护您的甘蔗作物了吗？",
+    "subtitle": "加入数千名信任Tebulink进行AI驱动病害检测的农民。",
+    "primary": "开始免费试用",
+    "secondary": "联系销售"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "对Tebulink有疑问？我们的团队随时准备帮助您充分利用我们的平台。",
+    "email": "电子邮件",
+    "phone": "电话",
+    "address": "地址",
+    "form": {
+      "name": "姓名",
+      "email": "电子邮箱",
+      "subject": "主题",
+      "message": "留言",
+      "submit": "发送消息"
+    }
+  },
+  "footer": {
+    "description": "通过AI驱动的病害检测和作物管理解决方案，为甘蔗农民赋能。",
+    "company": "公司",
+    "legal": "法律信息",
+    "rights": "© 2025 Tebulink 保留所有权利。"
+  }
+}
